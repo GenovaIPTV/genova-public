@@ -831,6 +831,22 @@
       text-transform: uppercase;
     }
 
+    .status-pill-progress {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 12px;
+      border-radius: var(--radius-full);
+      background: rgba(201, 151, 58, 0.16);
+      border: 1px solid rgba(201, 151, 58, 0.42);
+      color: var(--genova-amber-500);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
     .platform-card-title {
       font-family: var(--font-display);
       font-size: 1.45rem;
@@ -1644,14 +1660,15 @@
                   <span data-i18n="platforms.status.live">Available on Google Play</span>
                 </span>
               </div>
-              <h3 class="platform-card-title" data-i18n="platforms.android.title">Android (Phone &amp; Tablet)</h3>
+              <h3 class="platform-card-title" data-i18n="platforms.android.title">Android</h3>
               <p class="platform-card-desc" data-i18n="platforms.android.desc">
-                One-handed frosted Bottom Dock on phones, adaptive multi-pane Left Rail on 7&quot; and 10&quot; tablets, Picture-in-Picture multitasking, and instant offline-first catalog browsing.
+                One-handed frosted Bottom Dock on phones, adaptive multi-pane Left Rail on 7&quot; and 10&quot; tablets, Picture-in-Picture multitasking, and a 10-foot D-pad living-room UI with 2D EPG and Watch Next on Android TV &amp; Google TV.
               </p>
               <div class="platform-specs">
-                <span class="spec-chip" data-i18n="platforms.android.chip1">Android 8.0+</span>
-                <span class="spec-chip" data-i18n="platforms.android.chip2">Material Design 3</span>
+                <span class="spec-chip" data-i18n="platforms.android.chip1">Phone &amp; Tablet</span>
+                <span class="spec-chip" data-i18n="platforms.android.chip2">Android TV &amp; Google TV</span>
                 <span class="spec-chip" data-i18n="platforms.android.chip3">Picture-in-Picture</span>
+                <span class="spec-chip" data-i18n="platforms.android.chip4">Watch Next &amp; D-Pad</span>
               </div>
             </div>
             <div>
@@ -1667,24 +1684,23 @@
                 <div class="platform-icon-box" aria-hidden="true">
                   <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
                 </div>
-                <span class="status-pill-live">
-                  <span class="signal-dot" aria-hidden="true"></span>
-                  <span data-i18n="platforms.status.live">Available on Google Play</span>
+                <span class="status-pill-progress">
+                  <span data-i18n="platforms.status.inProgress">In Progress</span>
                 </span>
               </div>
-              <h3 class="platform-card-title" data-i18n="platforms.tv.title">Android TV &amp; Google TV</h3>
-              <p class="platform-card-desc" data-i18n="platforms.tv.desc">
-                Built from the ground up for 10-foot living-room viewing: crisp D-pad focus rings, collapsed Left Rail navigation, live 2D EPG grid, Watch Next integration, and fast channel zapping.
+              <h3 class="platform-card-title" data-i18n="platforms.firetv.title">Amazon Firestick &amp; Fire TV</h3>
+              <p class="platform-card-desc" data-i18n="platforms.firetv.desc">
+                Adapting the 10-foot living-room experience for Fire OS devices: D-pad &amp; Alexa remote navigation, live 2D EPG grid, hardware-accelerated playback, and direct distribution without Google Play Services.
               </p>
               <div class="platform-specs">
-                <span class="spec-chip" data-i18n="platforms.tv.chip1">10-Foot D-Pad UI</span>
-                <span class="spec-chip" data-i18n="platforms.tv.chip2">Watch Next Channel</span>
-                <span class="spec-chip" data-i18n="platforms.tv.chip3">Hardware Decoding</span>
+                <span class="spec-chip" data-i18n="platforms.firetv.chip1">Fire OS</span>
+                <span class="spec-chip" data-i18n="platforms.firetv.chip2">10-Foot D-Pad UI</span>
+                <span class="spec-chip" data-i18n="platforms.firetv.chip3">Hardware Decoding</span>
               </div>
             </div>
             <div>
-              <a class="btn-primary platform-cta-tv" href="https://play.google.com/store/apps/details?id=com.genova.player" target="_blank" rel="noopener noreferrer" data-i18n="platforms.tv.cta">
-                Install on Android TV
+              <a class="btn-secondary" href="https://github.com/GenovaIPTV/genova-public/discussions" target="_blank" rel="noopener noreferrer" data-i18n="platforms.firetv.cta">
+                Follow progress on GitHub
               </a>
             </div>
           </article>
@@ -2072,20 +2088,22 @@
         'platforms.title': 'Available now on Android & Android TV',
         'platforms.subtitle': 'One unified Google Play subscription covers your Android phones, tablets, and living-room TVs — with Apple and Desktop platforms following in order.',
         'platforms.status.live': 'Available on Google Play',
+        'platforms.status.inProgress': 'In Progress',
         'platforms.status.next': 'Next Release',
         'platforms.status.planned': 'Planned',
-        'platforms.android.title': 'Android (Phone & Tablet)',
-        'platforms.android.desc': 'One-handed frosted Bottom Dock on phones, adaptive multi-pane Left Rail on 7" and 10" tablets, Picture-in-Picture multitasking, and instant offline-first catalog browsing.',
-        'platforms.android.chip1': 'Android 8.0+',
-        'platforms.android.chip2': 'Material Design 3',
+        'platforms.android.title': 'Android',
+        'platforms.android.desc': 'One-handed frosted Bottom Dock on phones, adaptive multi-pane Left Rail on 7" and 10" tablets, Picture-in-Picture multitasking, and a 10-foot D-pad living-room UI with 2D EPG and Watch Next on Android TV & Google TV.',
+        'platforms.android.chip1': 'Phone & Tablet',
+        'platforms.android.chip2': 'Android TV & Google TV',
         'platforms.android.chip3': 'Picture-in-Picture',
+        'platforms.android.chip4': 'Watch Next & D-Pad',
         'platforms.android.cta': 'Get it on Google Play',
-        'platforms.tv.title': 'Android TV & Google TV',
-        'platforms.tv.desc': 'Built from the ground up for 10-foot living-room viewing: crisp D-pad focus rings, collapsed Left Rail navigation, live 2D EPG grid, Watch Next integration, and fast channel zapping.',
-        'platforms.tv.chip1': '10-Foot D-Pad UI',
-        'platforms.tv.chip2': 'Watch Next Channel',
-        'platforms.tv.chip3': 'Hardware Decoding',
-        'platforms.tv.cta': 'Install on Android TV',
+        'platforms.firetv.title': 'Amazon Firestick & Fire TV',
+        'platforms.firetv.desc': 'Adapting the 10-foot living-room experience for Fire OS devices: D-pad & Alexa remote navigation, live 2D EPG grid, hardware-accelerated playback, and direct distribution without Google Play Services.',
+        'platforms.firetv.chip1': 'Fire OS',
+        'platforms.firetv.chip2': '10-Foot D-Pad UI',
+        'platforms.firetv.chip3': 'Hardware Decoding',
+        'platforms.firetv.cta': 'Follow progress on GitHub',
         'platforms.rollout.label': 'Upcoming Platform Rollout Order',
         'platforms.rollout.follow': 'Follow release updates on GitHub →',
         'platforms.ios.title': 'iPhone (iOS)',
@@ -2215,20 +2233,22 @@
         'platforms.title': 'Disponible dès maintenant sur Android et Android TV',
         'platforms.subtitle': 'Un seul abonnement Google Play couvre vos téléphones Android, tablettes et téléviseurs — suivi des plateformes Apple et Desktop dans l’ordre.',
         'platforms.status.live': 'Disponible sur Google Play',
+        'platforms.status.inProgress': 'En cours',
         'platforms.status.next': 'Prochaine sortie',
         'platforms.status.planned': 'Planifié',
-        'platforms.android.title': 'Android (Téléphone & Tablette)',
-        'platforms.android.desc': 'Navigation tactile à une main sur téléphone, rail latéral multi-volets sur tablettes 7" et 10", mode Picture-in-Picture et catalogue local instantané.',
-        'platforms.android.chip1': 'Android 8.0+',
-        'platforms.android.chip2': 'Material Design 3',
+        'platforms.android.title': 'Android',
+        'platforms.android.desc': 'Navigation tactile à une main sur téléphone, rail latéral multi-volets sur tablettes 7" et 10", mode Picture-in-Picture, et interface salon D-pad à 3 mètres avec grille EPG 2D et Watch Next sur Android TV & Google TV.',
+        'platforms.android.chip1': 'Téléphone & Tablette',
+        'platforms.android.chip2': 'Android TV & Google TV',
         'platforms.android.chip3': 'Picture-in-Picture',
+        'platforms.android.chip4': 'Watch Next & D-pad',
         'platforms.android.cta': 'Télécharger sur Google Play',
-        'platforms.tv.title': 'Android TV & Google TV',
-        'platforms.tv.desc': 'Conçu pour la télécommande (D-pad) à 3 mètres : anneaux de focus nets, rail latéral discret, grille EPG 2D, intégration Watch Next et zapping rapide.',
-        'platforms.tv.chip1': 'Interface D-pad 10 pieds',
-        'platforms.tv.chip2': 'Chaîne Watch Next',
-        'platforms.tv.chip3': 'Décodage matériel',
-        'platforms.tv.cta': 'Installer sur Android TV',
+        'platforms.firetv.title': 'Amazon Firestick & Fire TV',
+        'platforms.firetv.desc': 'Adaptation de l’expérience salon pour les appareils Fire OS : navigation télécommande D-pad & Alexa, grille EPG 2D, décodage matériel et distribution directe sans Google Play Services.',
+        'platforms.firetv.chip1': 'Fire OS',
+        'platforms.firetv.chip2': 'Interface D-pad 10 pieds',
+        'platforms.firetv.chip3': 'Décodage matériel',
+        'platforms.firetv.cta': 'Suivre l’avancement sur GitHub',
         'platforms.rollout.label': 'Ordre de déploiement des prochaines plateformes',
         'platforms.rollout.follow': 'Suivre les sorties sur GitHub →',
         'platforms.ios.title': 'iPhone (iOS)',
