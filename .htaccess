@@ -13,6 +13,9 @@ Options -Indexes
   RewriteCond %{HTTP_HOST} ^www\. [NC]
   RewriteRule ^ https://mainthreadapps.com%{REQUEST_URI} [L,R=301]
 
+  # TEMPORARY: Downloader spike, remove with the spike-downloader-test release
+  RewriteRule ^genovaiptv/spike-test\.apk$ https://github.com/GenovaIPTV/genova-public/releases/download/spike-downloader-test/spike-test.apk [L,R=302]
+
   # Never serve dotfiles or the git metadata (except /.well-known)
   RewriteRule (^|/)\.(?!well-known/) - [L,R=404]
 
