@@ -73,8 +73,8 @@ Browsing the interface, managing favorites, and exploring the built-in demo cata
 
 - **🌐 Official Website**: [mainthreadapps.com/genovaiptv](https://mainthreadapps.com/genovaiptv/)
 - **📋 Release Notes**: [mainthreadapps.com/genovaiptv/releases](https://mainthreadapps.com/genovaiptv/releases/)
-- **🐛 Bug Reports**: [GitHub Issues](https://github.com/GenovaIPTV/genova-public/issues)
-- **💡 Feature Requests & Q&A**: [GitHub Discussions](https://github.com/GenovaIPTV/genova-public/discussions)
+- **🐛 Bug Reports**: [GitHub Issues](https://github.com/MainThreadApps/genova-public/issues)
+- **💡 Feature Requests & Q&A**: [GitHub Discussions](https://github.com/MainThreadApps/genova-public/discussions)
 - **⭐ Rate the app**: [Leave a review on Google Play](https://play.google.com/store/apps/details?id=com.genova.player)
 
 ---

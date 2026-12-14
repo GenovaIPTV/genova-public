@@ -24,4 +24,4 @@
 ## Distribution & Community
 
 - [Google Play Store](https://play.google.com/store/apps/details?id=com.genova.player): Official Android & Android TV release.
-- [GitHub Repository & Discussions](https://github.com/GenovaIPTV/genova-public): Public documentation, issue tracker, and community Q&A.
+- [GitHub Repository & Discussions](https://github.com/MainThreadApps/genova-public): Public documentation, issue tracker, and community Q&A.
